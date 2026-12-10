@@ -1,0 +1,15 @@
+{
+  "name": "prompt-master",
+  "owner": {
+    "name": "sgweje"
+  },
+  "metadata": {
+    "description": "Prompt Master: one click rewrites your rough draft into a better prompt."
+  },
+  "plugins": [
+    {
+      "name": "prompt-master",
+      "source": "./"
+    }
+  ]
+}

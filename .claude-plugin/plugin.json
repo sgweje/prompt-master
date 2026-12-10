@@ -1,0 +1,1 @@
+{ "name": "prompt-master", "version": "0.1.0", "license": "MIT", "author": { "name": "sgweje" }, "description": "One-click Prompt Master: rewrites your rough draft into a clearer, more complete prompt before you send it.", "types": "./types/index.d.ts" }
