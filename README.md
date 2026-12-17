@@ -26,6 +26,10 @@ claude plugin install prompt-master --marketplace sgweje/prompt-master
 
 The rewrite is a separate call to Claude Sonnet; nothing is sent until you press send yourself.
 
+## Running Claude Code on macOS Big Sur
+
+Current Claude Code needs macOS 13 or later. For Intel Macs on Big Sur (11.x), see [bigsur/](bigsur/README.md): a one-command installer for the last version that runs there.
+
 ## License
 
 MIT
